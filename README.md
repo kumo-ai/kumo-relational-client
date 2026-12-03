@@ -1,5 +1,10 @@
 # NVIDIA Kumo Relational Client
 
+> [!WARNING]
+> This project is deprecated and no longer maintained. Use
+> [structured-data-models-client](https://github.com/NVIDIA/structured-data-models-client)
+> instead: `pip install structured-data-models-client`.
+
 Make predictions on tables and relational data with NVIDIA Kumo
 structured-data foundation models, without training a model for each dataset.
 
