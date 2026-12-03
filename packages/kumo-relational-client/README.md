@@ -1,5 +1,10 @@
 # kumo-relational-client
 
+> [!WARNING]
+> This project is deprecated and no longer maintained. Use
+> [structured-data-models-client](https://github.com/NVIDIA/structured-data-models-client)
+> instead: `pip install structured-data-models-client`.
+
 Client for NVIDIA structured-data foundation model NIMs served behind the
 Universal TFM API. A thin client dispatches typed requests to
 per-model adapters; heavy model drivers are optional extras.

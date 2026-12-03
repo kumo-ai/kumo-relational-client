@@ -1,5 +1,10 @@
 # kumo_relational_engine
 
+> [!WARNING]
+> This project is deprecated and no longer maintained. Use
+> [structured-data-models-client](https://github.com/NVIDIA/structured-data-models-client)
+> instead: `pip install structured-data-models-client`.
+
 The Kumo Relational driver for the [`kumo-relational-client`](../kumo-relational-client/README.md) client.
 
 This distribution provides the heavy, client-side machinery a Kumo Relational prediction

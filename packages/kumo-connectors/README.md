@@ -1,5 +1,10 @@
 # kumo-connectors
 
+> [!WARNING]
+> This project is deprecated and no longer maintained. Use
+> [structured-data-models-client](https://github.com/NVIDIA/structured-data-models-client)
+> instead: `pip install structured-data-models-client`.
+
 Shared data-source connectors for the [`kumo-relational-client`](../kumo-relational-client/README.md) client and its
 model engines. One place that knows how to reach each warehouse, so the client
 (flat table reads) and the Kumo Relational driver (warehouse connections for
